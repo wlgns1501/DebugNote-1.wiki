@@ -1,0 +1,19 @@
+# FrontEnd
+ * JavaScript
+ * HTML
+ * CSS
+ * Styled-components
+ * React
+ * axios
+# BackEnd
+ * Node.js
+ * Express
+ * JWT
+ * Sequelize
+ * Bcrypt
+ * Mysql
+
+# Deploy
+ * EC2
+ * S3
+ * CodePipeline
