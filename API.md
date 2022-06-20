@@ -1,0 +1,1 @@
+[API](https://app.swaggerhub.com/apis/wlgns1501/DebugNote/1.0.0#/default/post_boards__id__bookmarks)
