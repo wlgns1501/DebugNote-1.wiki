@@ -1,12 +1,12 @@
 - 홈
   - [서비스 설명](https://github.com/wlgns1501/DebugNote-1/wiki)
 - 팀
-  - [WorkLog](https://github.com/wlgns1501/errorLog/wiki/WorkLog)
-  - [TeamRule](https://github.com/codestates/errorLog/wiki/Team-Rule)
+  - [WorkLog](https://github.com/wlgns1501/DebugNote-1/wiki/WorkLog)
+  - [TeamRule](https://github.com/wlgns1501/DebugNote-1/wiki/API/Team-Rule)
 - 기획
-  - [Requirements](https://github.com/codestates/errorLog/wiki/Requirments)
-  - [DB Schema](https://github.com/codestates/errorLog/wiki/DB-Schema)
-  - [WireFrame](https://github.com/codestates/debugNote/wiki/WireFrame)
-  - [API](https://app.swaggerhub.com/apis/wlgns1501/DebugNote/1.0.0#/default/post_boards__id__bookmarks)
+  - [Requirements](https://github.com/wlgns1501/DebugNote-1/wiki/Requirments)
+  - [DB Schema](https://github.com/wlgns1501/DebugNote-1/wiki/DB-Schema)
+  - [WireFrame](https://github.com/wlgns1501/DebugNote-1/wiki/WireFrame)
+  - [API](https://github.com/wlgns1501/DebugNote-1/wiki/API)
 - 기술 스택
-  - [Stack](https://github.com/codestates/debugNote/wiki/Stack)
+  - [Stack](https://github.com/wlgns1501/DebugNote-1/wiki/Stack)
