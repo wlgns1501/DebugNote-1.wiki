@@ -1,0 +1,12 @@
+- 홈
+  - [서비스 설명](https://github.com/codestates/errorLog/wiki#%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%A4%EB%AA%85)
+- 팀
+  - [WorkLog](https://github.com/codestates/errorLog/wiki/WorkLog)
+  - [TeamRule](https://github.com/codestates/errorLog/wiki/Team-Rule)
+- 기획
+  - [Requirements](https://github.com/codestates/errorLog/wiki/Requirments)
+  - [DB Schema](https://github.com/codestates/errorLog/wiki/DB-Schema)
+  - [WireFrame](https://github.com/codestates/debugNote/wiki/WireFrame)
+  - [API](https://app.swaggerhub.com/apis/wlgns1501/DebugNote/1.0.0#/default/post_boards__id__bookmarks)
+- 기술 스택
+  - [Stack](https://github.com/codestates/debugNote/wiki/Stack)
